@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Practical</string>
+
+        <string name="conference_title">Tech Conference 2025</string>
+        <string name="conference_location">Mehsana, Gujarat | 2.5 km away</string>
+        <string name="conference_description">Join us for a deep dive into the future of technology.</string>
+        <string name="live_updates">Live Updates Active</string>
+        <string name="featured_speakers">Featured Speakers</string>
+        <string name="schedule">Schedule</string>
+        <string name="reviews">Reviews</string>
+        <string name="buy_tickets">Buy Tickets</string>
+        <string name="calendar">Calendar</string>
+        <string name="all">ALL</string>
+        <string name="keynote">KEYNOTE</string>
+        <string name="workshop">WORKSHOP</string>
+        <string name="networking">NETWORKING</string>
+</resources>
